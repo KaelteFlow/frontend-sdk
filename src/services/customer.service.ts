@@ -1,4 +1,4 @@
-import {inject, Injectable} from '@angular/core';
+import {InjectionToken} from '@angular/core';
 import {Observable} from 'rxjs';
 import {
   ICustomer,
@@ -7,46 +7,22 @@ import {
   CustomersResponse,
   UsersResponse, CustomerObjectsResponse
 } from '@kaelteflow/shared';
-import {DATA_PROVIDER} from "../providers/data-provider.interface";
 
-@Injectable({
-  providedIn: 'root',
-})
-export class CustomerService {
-  dataService = inject(DATA_PROVIDER);
+export interface ICustomerService {
 
-  getCustomers(q: string): Observable<CustomersResponse> {
-    return this.dataService.get<CustomersResponse>('v1/customers', {
-      query: { q: q },
-    });
-  }
+  getCustomers(q: string): Observable<CustomersResponse>;
 
-  getCustomer(id: string): Observable<CustomerResponse> {
-    return this.dataService.get<CustomerResponse>('v1/customers/{0}', { params: [id] });
-  }
+  getCustomer(id: string): Observable<CustomerResponse>;
 
   getObjects(
     q: string,
     customer: IDatabaseEntry<ICustomer> | string,
-  ): Observable<CustomerObjectsResponse> {
-    return this.dataService.get<CustomerObjectsResponse>('v1/objects', {
-          query: {
-            q,
-            customer: typeof customer === 'string' ? customer : customer._id
-          }
-        }
-    );
-  }
+  ): Observable<CustomerObjectsResponse>;
 
   getAccounts(
     q: string,
     customer: IDatabaseEntry<ICustomer> | string,
-  ): Observable<UsersResponse> {
-    return this.dataService.get<UsersResponse>('v1/users', {
-      query: {
-        q,
-        customer: typeof customer === 'string' ? customer : customer._id
-      },
-    });
-  }
+  ): Observable<UsersResponse>;
 }
+
+export const CUSTOMER_SERVICE = new InjectionToken<ICustomerService>('CUSTOMER_SERVICE');

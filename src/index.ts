@@ -2,7 +2,7 @@
 // Definations
 // ============================================================================
 export * from './definations/Modul';
-export * from './definations/NavigationItem';
+export * from './definations/Navigation';
 
 // ============================================================================
 // Providers & Interfaces
