@@ -21,10 +21,10 @@
     "tslib": "2.8.0"
   },
   "peerDependencies": {
-    "@kaelteflow/shared": "workspace:*",
-    "@angular/common": "^22.2.4",
-    "@angular/core": "^22.2.4",
-    "@angular/router": "^22.2.4",
+    "@kaelteflow/shared": "1.0.0",
+    "@angular/common": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/router": "^22.3.0",
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
