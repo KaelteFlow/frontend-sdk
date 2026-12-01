@@ -1,6 +1,6 @@
 {
   "name": "@kaelteflow/frontend-sdk",
-  "version": "1.0.6-rc.3",
+  "version": "1.0.6-rc.7",
   "scripts": {
     "build": "ng-packagr -p ng-package.json"
   },

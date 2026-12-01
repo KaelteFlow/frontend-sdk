@@ -1,17 +1,19 @@
 import {RequiredScopes} from "@kaelteflow/shared";
+import {InjectionToken, Signal} from "@angular/core";
+
 
 export interface INavigationRoute {
-    path: string;
     name: string;
     icon?: string;
+    path?: string;
     permission?: RequiredScopes;
+    position?: INavigationPosition;
+    children?: INavigationRoute[];
 }
 
-export interface INavigationPosition extends INavigationRoute {
+export interface INavigationPosition {
     position: "after" | "before";
     target: string;
 }
 
-export interface INavigationGroup extends INavigationRoute {
-    children: INavigationRoute[];
-}
+export const NAVIGATION_ITEMS = new InjectionToken<Signal<INavigationRoute[]>>("NAVIGATION_ITEMS");
