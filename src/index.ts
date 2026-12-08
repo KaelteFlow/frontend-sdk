@@ -28,3 +28,8 @@ export * from './services/customer.service';
 export * from './services/objects.service';
 export * from './services/user.service';
 export * from './services/file.service';
+export * from './services/code-capture.service';
+export * from './services/label-printer.service';
+export * from './services/photo-capture.service';
+export * from './services/server-manifest.service';
+export * from './services/app-logo.service';
