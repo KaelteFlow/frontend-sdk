@@ -40,3 +40,4 @@ export * from './services/server-manifest.service';
 export * from './services/app-logo.service';
 export * from './services/license.service';
 export * from './services/push-routes.service';
+export * from './services/realtime.service';
