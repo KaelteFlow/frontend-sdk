@@ -1,6 +1,6 @@
 {
   "name": "@kaelteflow/frontend-sdk",
-  "version": "1.0.6-dev.14",
+  "version": "1.0.6-dev.15",
   "scripts": {
     "build": "ng-packagr -p ng-package.json"
   },
@@ -24,7 +24,7 @@
     "@angular/common": "^22.3.0",
     "@angular/core": "^22.3.0",
     "@angular/router": "^22.3.0",
-    "@kaelteflow/shared": "^1.0.1-dev.24",
+    "@kaelteflow/shared": "^1.0.1-dev.25",
     "rxjs": "^7.8.2"
   },
   "devDependencies": {
